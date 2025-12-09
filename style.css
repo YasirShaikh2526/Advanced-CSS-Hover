@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: grey;
+}
+
+body{
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    anchor-name: --some;
+}
+
+
+
+.box{
+    height: 36px;
+    width: 90px;
+    border-radius: 17px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+}
+.box:hover{
+    anchor-name: --some;
+}
+
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.anchor{
+    background-color: aliceblue;
+    position: absolute;
+    border-radius: 17px;
+    top: anchor(top);
+    bottom: anchor(bottom);
+    right: anchor(right);
+    left: anchor(left);
+    position-anchor: --some;
+    transition: all 0.3s linear;
+    pointer-events: none;
+    mix-blend-mode: difference;
+}
